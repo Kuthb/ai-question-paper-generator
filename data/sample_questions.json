@@ -1,0 +1,85 @@
+[
+  {
+    "subject": "English",
+    "questions": {
+      "Easy": [
+        { "text": "What is the plural of 'child'?" },
+        { "text": "Fill in the blank: She ___ going to school." },
+        { "text": "Choose the correct article: ___ apple a day keeps the doctor away." },
+        { "text": "Identify the verb in the sentence: The dog barked loudly." },
+        { "text": "Which word is a noun: run, happy, cat, quickly?" },
+        { "text": "What is the opposite of 'hot'?" },
+        { "text": "Rearrange into a correct sentence: playing / children / the / park / are / in." }
+      ],
+      "Medium": [
+        { "text": "Identify the figure of speech in: 'The world is a stage.'" },
+        { "text": "What is the synonym of 'begin'?" },
+        { "text": "Choose the correct tense: He ___ to the market yesterday. (go)" },
+        { "text": "Write the comparative form of 'beautiful'." },
+        { "text": "Which is the direct object: She gave me a book." },
+        { "text": "Identify the type of sentence: Can you help me?" },
+        { "text": "What is the antonym of 'brave'?" }
+      ],
+      "Hard": [
+        { "text": "Analyze the theme of ambition in Shakespeare’s Macbeth." },
+        { "text": "Explain the difference between metaphor and simile with examples." },
+        { "text": "Discuss the role of irony in 'The Gift of the Magi'." },
+        { "text": "What is the central conflict in 'Pride and Prejudice'?" },
+        { "text": "Evaluate the use of symbolism in 'The Road Not Taken' by Robert Frost." },
+        { "text": "How does foreshadowing contribute to suspense in literature?" }
+      ]
+    }
+  },
+  {
+    "subject": "Math",
+    "questions": {
+      "Easy": [
+        { "text": "What is 12 + 15?" },
+        { "text": "What is 7 × 8?" },
+        { "text": "What is half of 100?" },
+        { "text": "What is the value of 9²?" },
+        { "text": "Simplify: 25 ÷ 5" }
+      ],
+      "Medium": [
+        { "text": "Solve for x: 3x + 7 = 19" },
+        { "text": "Find the area of a rectangle with length 10 and breadth 5." },
+        { "text": "Simplify: (2x + 3x) – (x + 4)" },
+        { "text": "Find the mean of 5, 10, 15, 20, 25." },
+        { "text": "If the perimeter of a square is 36, find the side." }
+      ],
+      "Hard": [
+        { "text": "If f(x) = 2x² + 3x - 5, find f'(x)." },
+        { "text": "Find the roots of the equation: x² - 5x + 6 = 0." },
+        { "text": "A car travels 60 km in 1.5 hours. Find its speed in km/h." },
+        { "text": "Evaluate: ∫ (3x² + 2x) dx" },
+        { "text": "The probability of getting a head in a coin toss is 0.5. What is the probability of getting exactly 2 heads in 3 tosses?" }
+      ]
+    }
+  },
+  {
+    "subject": "Science",
+    "questions": {
+      "Easy": [
+        { "text": "What is H2O commonly called?" },
+        { "text": "Which planet is known as the Red Planet?" },
+        { "text": "What gas do humans inhale to survive?" },
+        { "text": "Name the largest organ in the human body." },
+        { "text": "What force pulls objects towards Earth?" }
+      ],
+      "Medium": [
+        { "text": "Name the process by which plants make food." },
+        { "text": "What is Newton’s third law of motion?" },
+        { "text": "Define photosynthesis." },
+        { "text": "What is the chemical symbol of Sodium?" },
+        { "text": "Explain why we see lightning before hearing thunder." }
+      ],
+      "Hard": [
+        { "text": "Explain the working principle of a nuclear reactor." },
+        { "text": "Describe how natural selection leads to evolution." },
+        { "text": "What is the difference between mitosis and meiosis?" },
+        { "text": "Explain the greenhouse effect and its impact on climate change." },
+        { "text": "How does the structure of DNA enable replication?" }
+      ]
+    }
+  }
+]
